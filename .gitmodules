@@ -1,0 +1,6 @@
+[submodule "VOYAE-Frontend"]
+	path = VOYAE-Frontend
+	url = https://github.com/Noureenaboarab/VOYAE-Frontend.git
+[submodule "VOYAE-Backend"]
+	path = VOYAE-Backend
+	url = https://github.com/Ibrahim-Soliman0/Packify.git
